@@ -1,2 +1,2 @@
-# The-SYSTEM
-Personalized productivity app
+# THE SYSTEM — Pocket Ascendant
+Upload index.html, manifest.json, sw.js, icon-192.png and icon-512.png to the root of your GitHub Pages repository. Enable Pages from main / (root). Open the HTTPS site in Chrome on Android, wait for initial loading, then use Install app / Add to Home screen. Test offline after the first successful online load. Export saves from the previous app and import them here; never upload private save files to GitHub. Storage is local to the website origin; no cloud sync or background Oracle notifications.
